@@ -6,9 +6,13 @@ The vex code in the point wrangle is based my rough interpretation of Coloumb's 
 
 https://en.wikipedia.org/wiki/Coulomb's_law
 
-You can directly copy paste the vex code from the link below.
-
+You can directly copy paste the vex code from the below link.
 https://github.com/manx151089/Electromagnetic-Field-in-Houdini-based-on-Coulombs-Law/blob/master/coulombsLaw_pointwrangle.cpp
+
+'ke' is a Coloumb's constant which i lowered the exponentfrom exp(10,9) to exp(10,1) of according to my scene scale and also to avoid hit infinity.
+
+``https://github.com/manx151089/Electromagnetic-Field-in-Houdini-based-on-Coulombs-Law/blob/master/coulombsLaw_pointwrangle.cpp``
+
 
 Also, toggle on the point0 checkbox in the add nodes and put a copy to points node and add a geometry you want to instance on those points.
 
