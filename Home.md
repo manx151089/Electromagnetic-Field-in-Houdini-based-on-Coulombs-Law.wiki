@@ -1,4 +1,4 @@
-Lets start with creating a grid and scattering some points on them plugging it into the first input of the point wrangle.After that in the next two inputs of the point wrangle plug in a couple of add nodes.
+Lets start with creating a grid and scattering some points on them plugging it into the first input of the point wrangle. After that in the next two inputs of the point wrangle plug in a couple of add nodes.
 
 ![](https://github.com/manx151089/Electromagnetic-Field-in-Houdini-based-on-Coulombs-Law/blob/master/img/coulombsLawVex_01.gif)
 
